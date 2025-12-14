@@ -31,7 +31,7 @@ export function Header() {
       <div className="flex items-center gap-2 md:hidden">
         <SidebarTrigger />
         <Logo className="h-6 w-6 text-primary" />
-        <span className="font-headline text-lg font-semibold">Sugar掌柜</span>
+        <span className="font-headline text-lg font-semibold">Kata Sweet Shop</span>
       </div>
 
       <div className="hidden md:block">

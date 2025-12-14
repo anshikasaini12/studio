@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils'
 import { FirebaseClientProvider } from '@/firebase'
 
 export const metadata: Metadata = {
-  title: 'Sugar掌柜',
+  title: 'Kata Sweet Shop',
   description: 'Sweet Shop Management System',
 }
 

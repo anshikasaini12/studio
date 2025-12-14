@@ -41,7 +41,7 @@ export function Nav() {
         <div className="flex h-12 items-center gap-2 px-2">
           <Logo className="text-primary" />
           <span className="font-headline text-lg font-semibold">
-            Sugar掌柜
+            Kata Sweet Shop
           </span>
         </div>
       </SidebarHeader>
@@ -66,7 +66,7 @@ export function Nav() {
       <SidebarFooter className="p-0">
         <Separator className="my-2" />
         <div className="p-2 text-center text-xs text-muted-foreground">
-          <p>&copy; 2024 Sugar掌柜. All rights reserved.</p>
+          <p>&copy; 2024 Kata Sweet Shop. All rights reserved.</p>
         </div>
       </SidebarFooter>
     </>
