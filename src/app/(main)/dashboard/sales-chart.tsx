@@ -40,7 +40,7 @@ export default function SalesChart({ data }: SalesChartProps) {
                 tickLine={false}
                 axisLine={false}
                 tickMargin={10}
-                tickFormatter={(value) => `$${value / 1000}K`}
+                tickFormatter={(value) => `₹${value / 1000}K`}
             />
             <ChartTooltip 
               cursor={false}

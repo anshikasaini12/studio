@@ -67,7 +67,7 @@ export default function OrdersPage() {
                   {order.date}
                 </TableCell>
                 <TableCell className="text-right">
-                  ${order.amount.toFixed(2)}
+                  ₹{order.amount.toFixed(2)}
                 </TableCell>
                 <TableCell>
                   <Badge variant={getStatusVariant(order.status)}>

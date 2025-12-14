@@ -40,7 +40,7 @@ export default function CustomersPage() {
                 <TableCell className="hidden sm:table-cell">{customer.email}</TableCell>
                 <TableCell className="hidden sm:table-cell">{customer.phone}</TableCell>
                 <TableCell className="hidden md:table-cell">{customer.joinDate}</TableCell>
-                <TableCell className="text-right">${customer.totalSpent.toFixed(2)}</TableCell>
+                <TableCell className="text-right">₹{customer.totalSpent.toFixed(2)}</TableCell>
               </TableRow>
             ))}
           </TableBody>

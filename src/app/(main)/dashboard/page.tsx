@@ -6,16 +6,16 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card'
-import { DollarSign, Package, ShoppingCart, Users } from 'lucide-react'
+import { IndianRupee, Package, ShoppingCart, Users } from 'lucide-react'
 import { salesData, orders, customers, products } from '@/lib/data'
 import SalesChart from './sales-chart'
 
 const kpiData = [
   {
     title: 'Total Revenue',
-    value: '$45,231.89',
+    value: '₹45,231.89',
     change: '+20.1% from last month',
-    icon: DollarSign,
+    icon: IndianRupee,
   },
   {
     title: 'Active Orders',

@@ -39,7 +39,7 @@ export default function ProductsPage() {
                 {product.description}
               </CardDescription>
               <div className="mt-4 text-lg font-semibold">
-                ${product.price.toFixed(2)}
+                ₹{product.price.toFixed(2)}
               </div>
             </div>
           </Card>
